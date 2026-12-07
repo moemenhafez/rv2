@@ -1,0 +1,6 @@
+@rv2wAPI_HostAddress = http://localhost:5210
+
+GET {{rv2wAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
